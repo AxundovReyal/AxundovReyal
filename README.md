@@ -58,12 +58,18 @@ New York City Subway stations, using open MTA data, weather and public holidays.
 
 `Python` · `PyTorch` · `LightGBM` · `Chronos` · `pandas` · `Streamlit`
 
-## 📊 GitHub stats
+### 🍅 [Tomato Leaf Disease Detection and Similarity Search](https://github.com/AxundovReyal/Comprehensive-Tomato-Disease-Detection-and-Similarity-Search-using-Deep-Learning)
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AxundovReyal&show_icons=true&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AxundovReyal&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
+A deep learning system that classifies tomato leaf diseases from images and retrieves visually
+similar cases, built on 10 classes of the PlantVillage dataset.
+
+- Benchmarked 6 architectures: baseline CNN, AlexNet, Inception v3, DeepLabV3, U-Net++ and Recurrent U-Net
+- Best model (AlexNet) reached **98.7% validation accuracy** and **0.986 F1**
+- FAISS-based similarity search returns the most similar known cases for a new leaf image
+- Vision component of **Explainable Agro AI**, submitted to the **Gemma 4 Good Hackathon (Google DeepMind × Kaggle)**, where a LoRA fine-tuned Gemma model adds multilingual guidance for farmers
+
+`Python` · `TensorFlow/Keras` · `PyTorch` · `FAISS` · `Computer Vision`
+
 ## 🌱 Currently
 
 - 🎓 Preparing applications for an MSc in Artificial Intelligence
