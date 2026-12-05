@@ -78,7 +78,7 @@ built from Azerbaijani Wikipedia, and a systematic study of retrievers and small
 - Compares 8 retrievers: BM25 (with Azerbaijani-aware normalisation and light stemming), LaBSE, multilingual-E5, BGE-M3 and a hybrid
 - Evaluates 6 small open LLMs (0.5–3B: Qwen2.5, Llama 3.2, Gemma 2) in closed-book, RAG and oracle-context settings to separate knowledge, retrieval and reading errors
 - Questions drafted by an LLM and reviewed by hand; runs end-to-end on a free Colab GPU
-- 🚧 *Work in progress: results coming soon*
+- **Key finding:** small LLMs answer almost no Azerbaijani questions without retrieval (≤5%), but with a hybrid retriever 2–3B models reach 82–83% accuracy, while models under 2B are confused by retrieved context
 
 `Python` · `Transformers` · `Sentence-Transformers` · `RAG` · `LLM evaluation` · `NLP`
 
