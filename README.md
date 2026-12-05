@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Reyal Akhundov 👋</h1>
+<h1 align="center">Hi, I'm Reyal Akhundov </h1>
 <h3 align="center">Data Analytics Specialist @ Baku Metro · Computer Science student @ AzTU</h3>
 
 <p align="center">
