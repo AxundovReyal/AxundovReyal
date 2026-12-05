@@ -70,6 +70,18 @@ similar cases, built on 10 classes of the PlantVillage dataset.
 
 `Python` · `TensorFlow/Keras` · `PyTorch` · `FAISS` · `Computer Vision`
 
+### 🇦🇿 [AzRAG-Bench: Retrieval-Augmented QA in Azerbaijani](https://github.com/AxundovReyal/azerbaijani-rag-benchmark)
+
+The first open, human-verified benchmark for Retrieval-Augmented Generation in Azerbaijani,
+built from Azerbaijani Wikipedia, and a systematic study of retrievers and small LLMs on it.
+
+- Compares 8 retrievers: BM25 (with Azerbaijani-aware normalisation and light stemming), LaBSE, multilingual-E5, BGE-M3 and a hybrid
+- Evaluates 6 small open LLMs (0.5–3B: Qwen2.5, Llama 3.2, Gemma 2) in closed-book, RAG and oracle-context settings to separate knowledge, retrieval and reading errors
+- Questions drafted by an LLM and reviewed by hand; runs end-to-end on a free Colab GPU
+- 🚧 *Work in progress: results coming soon*
+
+`Python` · `Transformers` · `Sentence-Transformers` · `RAG` · `LLM evaluation` · `NLP`
+
 ## 🌱 Currently
 
 - 🎓 Preparing applications for an MSc in Artificial Intelligence
