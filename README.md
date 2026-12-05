@@ -43,7 +43,27 @@ and preparing to pursue an **MSc in Artificial Intelligence**.
 **Data:** ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 **Tools:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+## 📌 Featured project
 
+### 🚇 [Day-Ahead Metro Ridership Forecasting](https://github.com/AxundovReyal/metro-ridership-forecasting)
+
+A reproducible benchmark of 7 forecasting models for hourly passenger demand at the 20 busiest
+New York City Subway stations, using open MTA data, weather and public holidays.
+
+- Compares statistical baselines, **LightGBM**, a global **LSTM** (PyTorch) and the **Chronos-Bolt** foundation model
+- Leakage-safe day-ahead evaluation with MAE, RMSE, WAPE, MASE and peak-hour error
+- **Key finding:** zero-shot Chronos-Bolt, never trained on this data, was the most accurate model
+  (WAPE 12.6%, about 28% lower MAE than the weekly baseline) and outperformed the trained models
+- Interactive Streamlit dashboard, automated tests and CI
+
+`Python` · `PyTorch` · `LightGBM` · `Chronos` · `pandas` · `Streamlit`
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AxundovReyal&show_icons=true&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AxundovReyal&layout=compact&hide_border=true" alt="Top languages"/>
+</p>
 ## 🌱 Currently
 
 - 🎓 Preparing applications for an MSc in Artificial Intelligence
